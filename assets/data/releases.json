@@ -47,7 +47,7 @@
         "state": "uploaded",
         "size": 213684,
         "digest": "sha256:79a3e27a4eb8f753a131be5f801d0a7dfbfa5c714ee3a1d5d19c8b6f9716650e",
-        "download_count": 15,
+        "download_count": 16,
         "created_at": "2026-07-13T23:53:39Z",
         "updated_at": "2026-07-13T23:53:39Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_422_BLT-ProUI-EX-07-13.bin"
@@ -155,7 +155,7 @@
         "state": "uploaded",
         "size": 219428,
         "digest": "sha256:29aebb60577a8b0c73953b39028d6630c3edcc03a226ff4da6866667c97b785c",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T23:53:41Z",
         "updated_at": "2026-07-13T23:53:41Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_422_BLT-ProUI-EX-MPC-07-13.bin"
@@ -191,7 +191,7 @@
         "state": "uploaded",
         "size": 209364,
         "digest": "sha256:484a0200b28bdcc32d4beedd0276b51a78c3830e1e38e11d94f182427e4e5acd",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T23:52:19Z",
         "updated_at": "2026-07-13T23:52:20Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_422_BMP_BLT-ProUI-EX-07-13.bin"
@@ -299,7 +299,7 @@
         "state": "uploaded",
         "size": 215124,
         "digest": "sha256:1111ec8ad65334fca63954f613392879bf1398701c5d35839839733796681a5a",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-07-13T23:53:42Z",
         "updated_at": "2026-07-13T23:53:42Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_422_BMP_BLT-ProUI-EX-MPC-07-13.bin"
@@ -839,7 +839,7 @@
         "state": "uploaded",
         "size": 219756,
         "digest": "sha256:ca9710020b6e2a28f7ddbf1780910ee222fab657612ed3e4e49527a8e94ff88f",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-07-14T00:11:55Z",
         "updated_at": "2026-07-14T00:11:55Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_422_IND_UBL-ProUI-EX-07-14.bin"
@@ -947,7 +947,7 @@
         "state": "uploaded",
         "size": 225532,
         "digest": "sha256:ba6334fee6d99c2697e65bdbf26702b253a6c820f79ff5211902146b7f2d6814",
-        "download_count": 1,
+        "download_count": 2,
         "created_at": "2026-07-14T00:01:52Z",
         "updated_at": "2026-07-14T00:01:52Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_422_IND_UBL-ProUI-EX-MPC-07-14.bin"
@@ -983,7 +983,7 @@
         "state": "uploaded",
         "size": 199644,
         "digest": "sha256:d86926feac77a3c9103ad182f1d6a1b3174d5dbb821c7190d871a4a42d16f30c",
-        "download_count": 6,
+        "download_count": 8,
         "created_at": "2026-07-13T23:16:12Z",
         "updated_at": "2026-07-13T23:16:13Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_422_MM-ProUI-EX-07-13.bin"
@@ -2999,7 +2999,7 @@
         "state": "uploaded",
         "size": 174152,
         "digest": "sha256:3db809130b8df35dfc71dfb60c766ac13c76b824c0a51eeb71b50d1eab0ca62d",
-        "download_count": 12,
+        "download_count": 13,
         "created_at": "2026-07-13T23:02:46Z",
         "updated_at": "2026-07-13T23:02:46Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_427_Default-07-13.bin"
@@ -3359,7 +3359,7 @@
         "state": "uploaded",
         "size": 219732,
         "digest": "sha256:405d50bc37a4c10dab34af849b3b8938b72c39936630611b28eb231dcc78f10d",
-        "download_count": 1,
+        "download_count": 2,
         "created_at": "2026-07-14T00:01:14Z",
         "updated_at": "2026-07-14T00:01:14Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_427_IND_UBL-ProUI-EX-07-13.bin"
@@ -3467,7 +3467,7 @@
         "state": "uploaded",
         "size": 225508,
         "digest": "sha256:805bbb09dfa7dfd9ca30df6984cd0d29f08121b78b1584a28266adb84a214db1",
-        "download_count": 1,
+        "download_count": 2,
         "created_at": "2026-07-13T23:49:05Z",
         "updated_at": "2026-07-13T23:49:05Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_427_IND_UBL-ProUI-EX-MPC-07-13.bin"
@@ -3503,7 +3503,7 @@
         "state": "uploaded",
         "size": 199612,
         "digest": "sha256:0402895d8eeab9ee5f856171330d4a3167a90d8f31a1a7605c89c05b18770e37",
-        "download_count": 10,
+        "download_count": 12,
         "created_at": "2026-07-13T23:15:09Z",
         "updated_at": "2026-07-13T23:15:09Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_427_MM-ProUI-EX-07-13.bin"
@@ -3575,7 +3575,7 @@
         "state": "uploaded",
         "size": 211680,
         "digest": "sha256:01382ba33986b64ea257290653d7f00c0b791e13d9938b0b8096cbb1db2872e3",
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2026-07-13T23:11:53Z",
         "updated_at": "2026-07-13T23:11:53Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_427_MM-ProUI-EX-IS-MPC-07-13.bin"
@@ -5087,7 +5087,7 @@
         "state": "uploaded",
         "size": 215732,
         "digest": "sha256:da0d99aaedc87bccbb4b36adc1eea70fa3db91ad7c970208f65addb3a5d009cd",
-        "download_count": 13,
+        "download_count": 16,
         "created_at": "2026-07-14T00:04:44Z",
         "updated_at": "2026-07-14T00:04:44Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_BLT-07-14.bin"
@@ -5231,7 +5231,7 @@
         "state": "uploaded",
         "size": 223900,
         "digest": "sha256:7981702012f0e37c1d20f8ac3ea0533d16ed2a33923d9793161bf86af9d41207",
-        "download_count": 80,
+        "download_count": 83,
         "created_at": "2026-07-13T23:45:20Z",
         "updated_at": "2026-07-13T23:45:20Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_BLT-ProUI-EX-07-13.bin"
@@ -5303,7 +5303,7 @@
         "state": "uploaded",
         "size": 231388,
         "digest": "sha256:815e365d51fd39777a58daaa173332d6804e279d620c14ae35737fd4e9f3ea4a",
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2026-07-13T23:45:11Z",
         "updated_at": "2026-07-13T23:45:11Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_BLT-ProUI-EX-IS-MPC-07-13.bin"
@@ -5807,7 +5807,7 @@
         "state": "uploaded",
         "size": 186580,
         "digest": "sha256:d7baffa77616d21e6b9aedfa9cff96be64c5bb86d30c5d8088c342836b3dd7dc",
-        "download_count": 61,
+        "download_count": 63,
         "created_at": "2026-07-13T23:01:39Z",
         "updated_at": "2026-07-13T23:01:39Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_Default-07-13.bin"
@@ -6167,7 +6167,7 @@
         "state": "uploaded",
         "size": 224924,
         "digest": "sha256:675f90d8f666a4b390af731c5854ad3a48e0edb7be1aa3dd0c7d3de14ee03e8f",
-        "download_count": 1,
+        "download_count": 2,
         "created_at": "2026-07-13T23:54:57Z",
         "updated_at": "2026-07-13T23:54:58Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_IND_UBL-ProUI-EX-07-13.bin"
@@ -6239,7 +6239,7 @@
         "state": "uploaded",
         "size": 223020,
         "digest": "sha256:3bd7f68e02bd8e2fbcd498f0e727fa6617f5450b2a21536ad2960cec860e97cc",
-        "download_count": 1,
+        "download_count": 2,
         "created_at": "2026-07-13T23:37:23Z",
         "updated_at": "2026-07-13T23:37:23Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_IND_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -6275,7 +6275,7 @@
         "state": "uploaded",
         "size": 228236,
         "digest": "sha256:f27c4793c338e1faa0a8f21b12192af1f34cd43c01331711c673592d5d8799ef",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T23:34:58Z",
         "updated_at": "2026-07-13T23:34:59Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_IND_UBL-ProUI-EX-MPC-07-13.bin"
@@ -6311,7 +6311,7 @@
         "state": "uploaded",
         "size": 211636,
         "digest": "sha256:5e9595889ca0a2e12b7645c6f51c43c0f30241c762ec6dbaac33ce1f4fd91285",
-        "download_count": 56,
+        "download_count": 58,
         "created_at": "2026-07-13T23:18:42Z",
         "updated_at": "2026-07-13T23:18:43Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_MM-ProUI-EX-07-13.bin"
@@ -6347,7 +6347,7 @@
         "state": "uploaded",
         "size": 217796,
         "digest": "sha256:a9155656306fbd09094dcd41bae7cbd1822ce2403d858116896fe1a6e4ab2bbc",
-        "download_count": 10,
+        "download_count": 12,
         "created_at": "2026-07-13T23:18:16Z",
         "updated_at": "2026-07-13T23:18:16Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_MM-ProUI-EX-IS-07-13.bin"
@@ -6383,7 +6383,7 @@
         "state": "uploaded",
         "size": 223364,
         "digest": "sha256:e39b222a779bc6b60926131c8194b5bf812754b5cedcc30523089b3f68df85f7",
-        "download_count": 23,
+        "download_count": 24,
         "created_at": "2026-07-13T23:17:31Z",
         "updated_at": "2026-07-13T23:17:31Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_MM-ProUI-EX-IS-MPC-07-13.bin"
@@ -6419,7 +6419,7 @@
         "state": "uploaded",
         "size": 217060,
         "digest": "sha256:7f70b866fb355ec1b14bf5c3ad1832e4898a64733fee8b492faf67211d7ed381",
-        "download_count": 14,
+        "download_count": 15,
         "created_at": "2026-07-13T23:17:47Z",
         "updated_at": "2026-07-13T23:17:48Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_MM-ProUI-EX-MPC-07-13.bin"
@@ -8327,7 +8327,7 @@
         "state": "uploaded",
         "size": 227628,
         "digest": "sha256:da9c79106c1afa4880ac5a7d438a4a50413264836d40ad42e9ea53fb88f6519e",
-        "download_count": 32,
+        "download_count": 35,
         "created_at": "2026-07-13T23:56:47Z",
         "updated_at": "2026-07-13T23:56:48Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_UBL-ProUI-EX-07-13.bin"
@@ -8399,7 +8399,7 @@
         "state": "uploaded",
         "size": 225604,
         "digest": "sha256:7cfcb621171ff2fef6a1925fbe076148821df3287953ab2c463c56cd87e8098b",
-        "download_count": 26,
+        "download_count": 27,
         "created_at": "2026-07-13T23:47:42Z",
         "updated_at": "2026-07-13T23:47:42Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -8435,7 +8435,7 @@
         "state": "uploaded",
         "size": 230956,
         "digest": "sha256:f094de406ea15c75187d53f6e907dd79a7f1dca8f430204efceadcccbfa1ecc4",
-        "download_count": 17,
+        "download_count": 18,
         "created_at": "2026-07-13T23:48:38Z",
         "updated_at": "2026-07-13T23:48:38Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_GD32_UBL-ProUI-EX-MPC-07-13.bin"
@@ -9191,7 +9191,7 @@
         "state": "uploaded",
         "size": 187036,
         "digest": "sha256:cd9a0ea1a5940d766f3832ad0bbd30c31a4d02a5f7f40bdfc41be727b8ea0ec6",
-        "download_count": 57,
+        "download_count": 60,
         "created_at": "2026-07-13T23:05:37Z",
         "updated_at": "2026-07-13T23:05:37Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_Default-07-13.bin"
@@ -9335,7 +9335,7 @@
         "state": "uploaded",
         "size": 223628,
         "digest": "sha256:1b3b3a61a5a422bf4f1585d3099f76e09d3c7695f1ec714d7776846596e3cf66",
-        "download_count": 10,
+        "download_count": 11,
         "created_at": "2026-07-13T23:55:05Z",
         "updated_at": "2026-07-13T23:55:06Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_IND_SPDY5_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -9479,7 +9479,7 @@
         "state": "uploaded",
         "size": 223588,
         "digest": "sha256:b9e6f567eae6685642e14e3f41f82f9889d68fbab35c875cd8a279fda22e55a8",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-07-13T23:55:27Z",
         "updated_at": "2026-07-13T23:55:27Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_IND_SPRT13_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -9551,7 +9551,7 @@
         "state": "uploaded",
         "size": 225380,
         "digest": "sha256:3d9adf0398c9174de7fd826c534521f0623de9c3512dbb0899e4b5000bb368bc",
-        "download_count": 54,
+        "download_count": 59,
         "created_at": "2026-07-14T00:11:06Z",
         "updated_at": "2026-07-14T00:11:06Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_IND_UBL-ProUI-EX-07-14.bin"
@@ -9587,7 +9587,7 @@
         "state": "uploaded",
         "size": 226180,
         "digest": "sha256:1af6b38cb304da4ea250fa08e6ffe41eb1f113ee05f4360674aeaeb5f6b51be8",
-        "download_count": 10,
+        "download_count": 11,
         "created_at": "2026-07-14T00:07:35Z",
         "updated_at": "2026-07-14T00:07:35Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_IND_UBL-ProUI-EX-IS-07-14.bin"
@@ -9623,7 +9623,7 @@
         "state": "uploaded",
         "size": 223468,
         "digest": "sha256:53c61a950414414bc41b7dc717c5e657bfe359a162138de23110a832d0a156f7",
-        "download_count": 21,
+        "download_count": 23,
         "created_at": "2026-07-13T23:57:00Z",
         "updated_at": "2026-07-13T23:57:00Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_IND_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -9659,7 +9659,7 @@
         "state": "uploaded",
         "size": 228692,
         "digest": "sha256:13419037ab8329ed17ae7e9a0b137715dd10823379a029b2a9c2b17d4e815942",
-        "download_count": 10,
+        "download_count": 11,
         "created_at": "2026-07-13T23:55:01Z",
         "updated_at": "2026-07-13T23:55:01Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_IND_UBL-ProUI-EX-MPC-07-13.bin"
@@ -9695,7 +9695,7 @@
         "state": "uploaded",
         "size": 212092,
         "digest": "sha256:736a2e508ffb53ea19d2b740a34e6a64a41e60968def94b8af72bc45aa893091",
-        "download_count": 69,
+        "download_count": 72,
         "created_at": "2026-07-13T23:06:46Z",
         "updated_at": "2026-07-13T23:06:46Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_MM-ProUI-EX-07-13.bin"
@@ -9767,7 +9767,7 @@
         "state": "uploaded",
         "size": 223820,
         "digest": "sha256:178feec1721abd90c554f0f9cf378bdedee1fc76e9caee1b789807a1e7590128",
-        "download_count": 22,
+        "download_count": 25,
         "created_at": "2026-07-13T23:18:13Z",
         "updated_at": "2026-07-13T23:18:14Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_MM-ProUI-EX-IS-MPC-07-13.bin"
@@ -11711,7 +11711,7 @@
         "state": "uploaded",
         "size": 228084,
         "digest": "sha256:979799c5f1112ff9ac016be72d52bc3976b1342e2df73e30089ac5e68e597bb9",
-        "download_count": 107,
+        "download_count": 113,
         "created_at": "2026-07-14T00:10:29Z",
         "updated_at": "2026-07-14T00:10:29Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_UBL-ProUI-EX-07-14.bin"
@@ -11747,7 +11747,7 @@
         "state": "uploaded",
         "size": 228892,
         "digest": "sha256:daabfc37064d2b04f662fce646bdb5bfd11691ddb711e7ba10f1238b796f370a",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-07-14T00:07:42Z",
         "updated_at": "2026-07-14T00:07:42Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_UBL-ProUI-EX-IS-07-14.bin"
@@ -11783,7 +11783,7 @@
         "state": "uploaded",
         "size": 226052,
         "digest": "sha256:1e5a1a96aa78a8b720ccd05b148a40619f8556de03de9de1109ab87a7c598c63",
-        "download_count": 25,
+        "download_count": 26,
         "created_at": "2026-07-13T23:53:55Z",
         "updated_at": "2026-07-13T23:53:55Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -11819,7 +11819,7 @@
         "state": "uploaded",
         "size": 231404,
         "digest": "sha256:a4c59ca79bb9dbbad20f19b07d63b8e2ecfadca63e83213625bc44edb4514a14",
-        "download_count": 16,
+        "download_count": 17,
         "created_at": "2026-07-14T00:07:20Z",
         "updated_at": "2026-07-14T00:07:20Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/Aquila_N32_UBL-ProUI-EX-MPC-07-14.bin"
@@ -18767,7 +18767,7 @@
         "state": "uploaded",
         "size": 223780,
         "digest": "sha256:ba825b56f5e864f6768b13a2d69d69a91d27556171ba51ba959ef13ce7634d43",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-07-13T23:50:12Z",
         "updated_at": "2026-07-13T23:50:13Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/TJC-Aquila_GD32_BLT-ProUI-EX-07-13.bin"
@@ -22799,7 +22799,7 @@
         "state": "uploaded",
         "size": 225420,
         "digest": "sha256:ab560e5cb4f90882103af6191ff6d655b4297ff3a68da338c8e774c011b750e9",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-07-14T00:07:24Z",
         "updated_at": "2026-07-14T00:07:24Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/TJC-Aquila_N32_IND_SPDY5_UBL-ProUI-EX-07-14.bin"
@@ -23303,7 +23303,7 @@
         "state": "uploaded",
         "size": 223716,
         "digest": "sha256:e9a4a720b37cdf6d8c43b43ab706fb42c15b952ede966aeaaeefbe6964246fe2",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-07-13T23:19:11Z",
         "updated_at": "2026-07-13T23:19:11Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7/TJC-Aquila_N32_MM-ProUI-EX-IS-MPC-07-13.bin"
@@ -31026,7 +31026,7 @@
         "state": "uploaded",
         "size": 219608,
         "digest": "sha256:f8c044fd84a1d758d0130d1dd86ccc78a99a8eaad0a4afd7cec114925413de4d",
-        "download_count": 3,
+        "download_count": 8,
         "created_at": "2026-07-13T23:10:12Z",
         "updated_at": "2026-07-13T23:10:13Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_BLT-07-13.bin"
@@ -31062,7 +31062,7 @@
         "state": "uploaded",
         "size": 227792,
         "digest": "sha256:ce512cfbe76c5f2d1221395ec41f468eb5c5eae9300808b4ad0d677d08898c5f",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-07-13T23:01:30Z",
         "updated_at": "2026-07-13T23:01:30Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_BLT-IS-07-13.bin"
@@ -31098,7 +31098,7 @@
         "state": "uploaded",
         "size": 233812,
         "digest": "sha256:3905ca53b2362646fee6b217f1858e26088ad72942b627a1af60567c7c69beee",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-07-13T23:03:59Z",
         "updated_at": "2026-07-13T23:04:00Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_BLT-IS-MPC-07-13.bin"
@@ -31170,7 +31170,7 @@
         "state": "uploaded",
         "size": 214380,
         "digest": "sha256:99fea03a99879219b182eff32391efdd46e398f9cd3d098a9180dedb804c4e46",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-07-13T23:08:09Z",
         "updated_at": "2026-07-13T23:08:10Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_BMP_BLT-07-13.bin"
@@ -31242,7 +31242,7 @@
         "state": "uploaded",
         "size": 228648,
         "digest": "sha256:1cc082266eacd9320a4f8d06f1636c974930a45fcd291d6eb53be29b14025b33",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T23:01:29Z",
         "updated_at": "2026-07-13T23:01:29Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_BMP_BLT-IS-MPC-07-13.bin"
@@ -31458,7 +31458,7 @@
         "state": "uploaded",
         "size": 245248,
         "digest": "sha256:487b777a8f428f0056472594ef2ec47eb9019f0237601dd388c547cceb477419",
-        "download_count": 5,
+        "download_count": 8,
         "created_at": "2026-07-13T23:02:12Z",
         "updated_at": "2026-07-13T23:02:12Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_UBL-07-13.bin"
@@ -31494,7 +31494,7 @@
         "state": "uploaded",
         "size": 253392,
         "digest": "sha256:3691c2c77b3c24fb549ba2b1841e35af2d6bc5932a4977bd6ff7de47df392a02",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-07-13T23:05:26Z",
         "updated_at": "2026-07-13T23:05:26Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_UBL-IS-07-13.bin"
@@ -31530,7 +31530,7 @@
         "state": "uploaded",
         "size": 259420,
         "digest": "sha256:0e5986c8787da29ac6ca8d40f2798b05d65ba196779e1071a51703769bace677",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-07-13T23:05:46Z",
         "updated_at": "2026-07-13T23:05:47Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_UBL-IS-MPC-07-13.bin"
@@ -31566,7 +31566,7 @@
         "state": "uploaded",
         "size": 251464,
         "digest": "sha256:96c21cc33d71c2c806ad1e54c7a52c8585cc0ebc85e6634b62fe33751f8ae4f6",
-        "download_count": 0,
+        "download_count": 1,
         "created_at": "2026-07-13T23:08:10Z",
         "updated_at": "2026-07-13T23:08:11Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_427_SPRT13_UBL-MPC-07-13.bin"
@@ -31746,7 +31746,7 @@
         "state": "uploaded",
         "size": 185300,
         "digest": "sha256:acc5b784174cf80acf8d83565723a21ebebc18603b6aca410457d3e9f3a67a89",
-        "download_count": 35,
+        "download_count": 39,
         "created_at": "2026-07-13T22:54:20Z",
         "updated_at": "2026-07-13T22:54:20Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_HC32_Default-07-13.bin"
@@ -31890,7 +31890,7 @@
         "state": "uploaded",
         "size": 190072,
         "digest": "sha256:d7098c00f8d3a7d559ff90d3187fe548d26a91f13b8809ccb5ee8311bacc9106",
-        "download_count": 19,
+        "download_count": 20,
         "created_at": "2026-07-13T22:45:32Z",
         "updated_at": "2026-07-13T22:45:32Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_HC32_MM-07-13.bin"
@@ -32322,7 +32322,7 @@
         "state": "uploaded",
         "size": 199996,
         "digest": "sha256:a7660e438673230a5cf8dcfc71427e041e0fea6c02ec908bce018279e81a5183",
-        "download_count": 12,
+        "download_count": 14,
         "created_at": "2026-07-13T22:41:54Z",
         "updated_at": "2026-07-13T22:41:54Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_N32_Default-07-13.bin"
@@ -32466,7 +32466,7 @@
         "state": "uploaded",
         "size": 210524,
         "digest": "sha256:89bb348d906931473676623bc3780731489e0d066685c7b624bda53b0e12db27",
-        "download_count": 6,
+        "download_count": 7,
         "created_at": "2026-07-13T22:41:58Z",
         "updated_at": "2026-07-13T22:41:58Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-C2/C2_N32_MM-07-13.bin"
@@ -33781,7 +33781,7 @@
         "state": "uploaded",
         "size": 193228,
         "digest": "sha256:324f3b274d2dc4b12621a363cac92c95a352a5f5fe96fb1a698aabfff1d26605",
-        "download_count": 19,
+        "download_count": 23,
         "created_at": "2026-07-13T22:36:47Z",
         "updated_at": "2026-07-13T22:36:47Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-HC32/HC32_BLT-ProUI-EX-07-13.bin"
@@ -34285,7 +34285,7 @@
         "state": "uploaded",
         "size": 168568,
         "digest": "sha256:a4c721ac04d17fd956b77a2319c1d950f3720519a3ee5a3e5b0b2c5b478a55d6",
-        "download_count": 32,
+        "download_count": 36,
         "created_at": "2026-07-13T22:29:57Z",
         "updated_at": "2026-07-13T22:29:57Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-HC32/HC32_Default-07-13.bin"
@@ -34429,7 +34429,7 @@
         "state": "uploaded",
         "size": 181728,
         "digest": "sha256:891d80f3a63133eef468773382be150ea2427309933f25ce2158fab0c201e112",
-        "download_count": 53,
+        "download_count": 61,
         "created_at": "2026-07-13T22:35:30Z",
         "updated_at": "2026-07-13T22:35:30Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-HC32/HC32_MM-ProUI-EX-07-13.bin"
@@ -36265,7 +36265,7 @@
         "state": "uploaded",
         "size": 206716,
         "digest": "sha256:0e9c11c54761f211a8f92b5be5e6016749ffad094f0fcf1cfa40f50faa29efaa",
-        "download_count": 22,
+        "download_count": 25,
         "created_at": "2026-07-13T22:50:37Z",
         "updated_at": "2026-07-13T22:50:37Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-HC32/HC32_UBL-ProUI-EX-07-13.bin"
@@ -36337,7 +36337,7 @@
         "state": "uploaded",
         "size": 207476,
         "digest": "sha256:2586cc6eebd99b12df82b1e2b5be6dd0348ed90a712c70a20ebf43e901a0cd3b",
-        "download_count": 12,
+        "download_count": 13,
         "created_at": "2026-07-13T22:50:16Z",
         "updated_at": "2026-07-13T22:50:16Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-HC32/HC32_UBL-ProUI-EX-MPC-07-13.bin"
@@ -39164,7 +39164,7 @@
         "state": "uploaded",
         "size": 225364,
         "digest": "sha256:7e7758810dde74ea2aae5387912afb10332f567341455bb9d5e9388bc9e6a005",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-07-13T21:35:23Z",
         "updated_at": "2026-07-13T21:35:23Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender-S1-F1_SPRT13_BMP_UBL-ProUI-EX-MPC-07-13.bin"
@@ -39416,7 +39416,7 @@
         "state": "uploaded",
         "size": 191576,
         "digest": "sha256:e2a75a5358fa84e1591ea268e2d6dbee8194ba5da3c0eb6b9c0ceb39ad3cf782",
-        "download_count": 6,
+        "download_count": 8,
         "created_at": "2026-07-13T21:43:47Z",
         "updated_at": "2026-07-13T21:43:47Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender-S1-F4_SPRT13_BMP_UBL-ProUI-EX-07-13.bin"
@@ -39452,7 +39452,7 @@
         "state": "uploaded",
         "size": 192412,
         "digest": "sha256:2b64b06481966ea18f0ad40b5addf523e161218ee72da4854ae772a57c52ec69",
-        "download_count": 5,
+        "download_count": 9,
         "created_at": "2026-07-13T21:32:18Z",
         "updated_at": "2026-07-13T21:32:18Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender-S1-F4_SPRT13_BMP_UBL-ProUI-EX-MPC-07-13.bin"
@@ -39524,7 +39524,7 @@
         "state": "uploaded",
         "size": 194664,
         "digest": "sha256:885f886c403c2c674a9f37d8bb73511c776f2e053c9ee95821908dc2fd1d35a6",
-        "download_count": 9,
+        "download_count": 12,
         "created_at": "2026-07-13T21:37:07Z",
         "updated_at": "2026-07-13T21:37:07Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender-S1-F4_SPRT13_UBL-ProUI-EX-MPC-07-13.bin"
@@ -39560,7 +39560,7 @@
         "state": "uploaded",
         "size": 213692,
         "digest": "sha256:1d78a82839f82b48c65a9409977458006480b2f496d708ccb733c50d0abfc9f1",
-        "download_count": 29,
+        "download_count": 31,
         "created_at": "2026-07-13T22:40:29Z",
         "updated_at": "2026-07-13T22:40:29Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_BLT-ProUI-EX-07-13.bin"
@@ -39632,7 +39632,7 @@
         "state": "uploaded",
         "size": 225784,
         "digest": "sha256:0bb757fcdd159a6340f3ba7c61b740d013b5ebbe16c2f9e3d9cf6fb90e9d597a",
-        "download_count": 15,
+        "download_count": 17,
         "created_at": "2026-07-13T22:24:56Z",
         "updated_at": "2026-07-13T22:24:56Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_BLT-ProUI-EX-IS-MPC-07-13.bin"
@@ -40136,7 +40136,7 @@
         "state": "uploaded",
         "size": 199644,
         "digest": "sha256:1d221e12270774d77de9530552cee0a26d7b77851bd013ea8e8be1fb294e6f39",
-        "download_count": 30,
+        "download_count": 32,
         "created_at": "2026-07-13T21:46:26Z",
         "updated_at": "2026-07-13T21:46:26Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_MM-ProUI-EX-07-13.bin"
@@ -40208,7 +40208,7 @@
         "state": "uploaded",
         "size": 211712,
         "digest": "sha256:203ec72dd7f8f83c7e05a869f3c5b5c8fadcbf99926f38f8b08297dfeb931fa5",
-        "download_count": 11,
+        "download_count": 15,
         "created_at": "2026-07-13T21:45:59Z",
         "updated_at": "2026-07-13T21:45:59Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_MM-ProUI-EX-IS-MPC-07-13.bin"
@@ -40244,7 +40244,7 @@
         "state": "uploaded",
         "size": 205412,
         "digest": "sha256:166a8c0fdac98c238f9d70bf1f461a6d52d1a0102fb9d224bc9d9925c240075e",
-        "download_count": 6,
+        "download_count": 7,
         "created_at": "2026-07-13T21:46:38Z",
         "updated_at": "2026-07-13T21:46:38Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_MM-ProUI-EX-MPC-07-13.bin"
@@ -41360,7 +41360,7 @@
         "state": "uploaded",
         "size": 232072,
         "digest": "sha256:aa70bce91bbf42d35f3d78c6b4edd6552c06429602e429372003fb5d3632ad1f",
-        "download_count": 6,
+        "download_count": 7,
         "created_at": "2026-07-13T22:22:28Z",
         "updated_at": "2026-07-13T22:22:29Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_SPRT13_BMP_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -41504,7 +41504,7 @@
         "state": "uploaded",
         "size": 236432,
         "digest": "sha256:035954cae081ac03c6af4c0c04045624dde08fbf727f03d5aea57c90e0f2ffa0",
-        "download_count": 11,
+        "download_count": 13,
         "created_at": "2026-07-13T22:23:01Z",
         "updated_at": "2026-07-13T22:23:01Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_SPRT13_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -41540,7 +41540,7 @@
         "state": "uploaded",
         "size": 230092,
         "digest": "sha256:a1d079463f639f5682b8d7cfe515826136ebe7219f3583b509eefb5bba28dfa8",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-07-13T22:32:58Z",
         "updated_at": "2026-07-13T22:32:58Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_SPRT13_UBL-ProUI-EX-MPC-07-13.bin"
@@ -41576,7 +41576,7 @@
         "state": "uploaded",
         "size": 224204,
         "digest": "sha256:52a2963c17c7b6c11efd41f327b216fe86d2049ccd88213995c3b499348cc37e",
-        "download_count": 37,
+        "download_count": 38,
         "created_at": "2026-07-13T22:34:03Z",
         "updated_at": "2026-07-13T22:34:03Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_UBL-ProUI-EX-07-13.bin"
@@ -41612,7 +41612,7 @@
         "state": "uploaded",
         "size": 230412,
         "digest": "sha256:ef5774cb5fce65b5b297a0641881bb259431ed8aa3038979e88b8013b63dc18b",
-        "download_count": 11,
+        "download_count": 13,
         "created_at": "2026-07-13T22:34:01Z",
         "updated_at": "2026-07-13T22:34:01Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_UBL-ProUI-EX-IS-07-13.bin"
@@ -41648,7 +41648,7 @@
         "state": "uploaded",
         "size": 236312,
         "digest": "sha256:427efde6486bb71b21a9996222665003b447d99278c9c2e2f851492c191b0c95",
-        "download_count": 59,
+        "download_count": 65,
         "created_at": "2026-07-13T22:22:23Z",
         "updated_at": "2026-07-13T22:22:23Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -41684,7 +41684,7 @@
         "state": "uploaded",
         "size": 229988,
         "digest": "sha256:7ab327f2520041085c1008afe3f3bcaf2bde6c83b91cdabbaec3bf0f2aa48987",
-        "download_count": 21,
+        "download_count": 27,
         "created_at": "2026-07-13T22:31:52Z",
         "updated_at": "2026-07-13T22:31:52Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_422_UBL-ProUI-EX-MPC-07-13.bin"
@@ -43448,7 +43448,7 @@
         "state": "uploaded",
         "size": 219956,
         "digest": "sha256:740b5fc4805fb86e27a63800a359cc54ffcb73e0eb3bbac67959ef45154b5de1",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-07-13T22:22:39Z",
         "updated_at": "2026-07-13T22:22:40Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_427_SPRT13_BMP_UBL-ProUI-EX-07-13.bin"
@@ -43664,7 +43664,7 @@
         "state": "uploaded",
         "size": 236408,
         "digest": "sha256:408106c0181b1634efc13b146b4537e91796bd7a82854230e6e1c7a45a84b833",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-07-13T22:06:22Z",
         "updated_at": "2026-07-13T22:06:22Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_427_SPRT13_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -43772,7 +43772,7 @@
         "state": "uploaded",
         "size": 230388,
         "digest": "sha256:68ab31a07032c56e594b7b55609dad02a1950ed4d46ea045ddfda0dc564bd088",
-        "download_count": 8,
+        "download_count": 9,
         "created_at": "2026-07-13T22:06:02Z",
         "updated_at": "2026-07-13T22:06:02Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_427_UBL-ProUI-EX-IS-07-13.bin"
@@ -43808,7 +43808,7 @@
         "state": "uploaded",
         "size": 236288,
         "digest": "sha256:6b676b73775ad1972a05902a3ca641113e297d81d5240b79ccaa627170bb4caf",
-        "download_count": 21,
+        "download_count": 22,
         "created_at": "2026-07-13T22:10:32Z",
         "updated_at": "2026-07-13T22:10:32Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_427_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -45032,7 +45032,7 @@
         "state": "uploaded",
         "size": 207684,
         "digest": "sha256:255cc0fed95a02872b153ad505ba24c9b91b1a206ea82e2b616177dfb2fce260",
-        "download_count": 23,
+        "download_count": 33,
         "created_at": "2026-07-13T22:44:29Z",
         "updated_at": "2026-07-13T22:44:30Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_BLT-ProUI-EX-07-13.bin"
@@ -45464,7 +45464,7 @@
         "state": "uploaded",
         "size": 175984,
         "digest": "sha256:da7218124fca382f28343bf4ccdca3cabc217ccbc88ada9e392b69ea189c8332",
-        "download_count": 10,
+        "download_count": 11,
         "created_at": "2026-07-13T21:32:03Z",
         "updated_at": "2026-07-13T21:32:03Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_Default-07-13.bin"
@@ -45608,7 +45608,7 @@
         "state": "uploaded",
         "size": 193812,
         "digest": "sha256:ea4ebb4a63c7f7e44254ffba7f6af89aa652e024a19e27310a386a6cf38c00f7",
-        "download_count": 19,
+        "download_count": 24,
         "created_at": "2026-07-13T21:38:22Z",
         "updated_at": "2026-07-13T21:38:23Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_MM-ProUI-EX-07-13.bin"
@@ -46472,7 +46472,7 @@
         "state": "uploaded",
         "size": 207796,
         "digest": "sha256:b276e75b9a507191727f13cc680003b266378bf3c2f01880b712c6cdc9068da9",
-        "download_count": 10,
+        "download_count": 16,
         "created_at": "2026-07-13T22:46:26Z",
         "updated_at": "2026-07-13T22:46:26Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_SPRT13_BLT-ProUI-EX-07-13.bin"
@@ -46832,7 +46832,7 @@
         "state": "uploaded",
         "size": 224772,
         "digest": "sha256:b6d35d5d7fe9b5804d313993b31e88a0a0304a9210b42763442e11e54759bfb2",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T22:18:53Z",
         "updated_at": "2026-07-13T22:18:53Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_SPRT13_BMP_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -47048,7 +47048,7 @@
         "state": "uploaded",
         "size": 217360,
         "digest": "sha256:5837e1b371343cdecc5283d2bc9a4b1ab165c57b9f1593285aa0c3479462ac75",
-        "download_count": 26,
+        "download_count": 36,
         "created_at": "2026-07-13T22:27:21Z",
         "updated_at": "2026-07-13T22:27:21Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_UBL-ProUI-EX-07-13.bin"
@@ -47084,7 +47084,7 @@
         "state": "uploaded",
         "size": 223816,
         "digest": "sha256:b708ffdb113818af463a8057b1bbcf344d3d8e1da3eb6060525638232ad94882",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-07-13T22:28:12Z",
         "updated_at": "2026-07-13T22:28:13Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_UBL-ProUI-EX-IS-07-13.bin"
@@ -47120,7 +47120,7 @@
         "state": "uploaded",
         "size": 228904,
         "digest": "sha256:bc2f274a6f56b90c9bc0dbb4924ee18a42e8df8cfee2fac7d97514dc6cd775a2",
-        "download_count": 23,
+        "download_count": 28,
         "created_at": "2026-07-13T22:17:55Z",
         "updated_at": "2026-07-13T22:17:55Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -47156,7 +47156,7 @@
         "state": "uploaded",
         "size": 222392,
         "digest": "sha256:7e7b4b00f3c9e28fa2823a7d594d1962a42bdc153928489ac386f667bdde373a",
-        "download_count": 28,
+        "download_count": 35,
         "created_at": "2026-07-13T22:26:21Z",
         "updated_at": "2026-07-13T22:26:22Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_422_UBL-ProUI-EX-MPC-07-13.bin"
@@ -48992,7 +48992,7 @@
         "state": "uploaded",
         "size": 224740,
         "digest": "sha256:0f0a72b15cc2ea32ae0dccb5901c46c2d90d65bf5717ac786cab86ef36ec1fca",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T21:59:57Z",
         "updated_at": "2026-07-13T21:59:58Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_427_SPRT13_BMP_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -49280,7 +49280,7 @@
         "state": "uploaded",
         "size": 228872,
         "digest": "sha256:44a49cbeb105fee709c573915579677f4b4d6835891779adb942a3fedb69a5c2",
-        "download_count": 6,
+        "download_count": 7,
         "created_at": "2026-07-13T22:01:47Z",
         "updated_at": "2026-07-13T22:01:47Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_427_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -49316,7 +49316,7 @@
         "state": "uploaded",
         "size": 222392,
         "digest": "sha256:78902f0e50dc5f7d56a0a177a797da81f279e1f1dc494b5a06423b6f8283b9bd",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-07-13T22:01:43Z",
         "updated_at": "2026-07-13T22:01:43Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_GD32_427_UBL-ProUI-EX-MPC-07-13.bin"
@@ -49964,7 +49964,7 @@
         "state": "uploaded",
         "size": 279224,
         "digest": "sha256:e3cf6275cc09fa604f0f4c15e13da9348498545478c652c10ee53125f619c7b4",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T21:59:22Z",
         "updated_at": "2026-07-13T21:59:23Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_SKR-Mini-E3-V3_BMP_UBL-ProUI-EX-IS-07-13.bin"
@@ -50144,7 +50144,7 @@
         "state": "uploaded",
         "size": 264380,
         "digest": "sha256:82d86b6b213c1fdad2d950f5e3c590c2db3ebef4e831c7cfac89231af7d0f236",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-07-13T21:42:19Z",
         "updated_at": "2026-07-13T21:42:19Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_SKR-Mini-E3-V3_MM-ProUI-EX-IS-MPC-07-13.bin"
@@ -50576,7 +50576,7 @@
         "state": "uploaded",
         "size": 287456,
         "digest": "sha256:18a048a67edc4fab54151916605271e6c150cd56f7f4dff31f490f30c95b17f1",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T21:54:30Z",
         "updated_at": "2026-07-13T21:54:30Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_SKR-Mini-E3-V3_SPDY5_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -50684,7 +50684,7 @@
         "state": "uploaded",
         "size": 279328,
         "digest": "sha256:7601f033026178106fe54880d55119601f5f920a857ab738a81ed6296ed93c2e",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T21:59:55Z",
         "updated_at": "2026-07-13T21:59:56Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_SKR-Mini-E3-V3_SPRT13_BMP_UBL-ProUI-EX-IS-07-13.bin"
@@ -50972,7 +50972,7 @@
         "state": "uploaded",
         "size": 281760,
         "digest": "sha256:5f53362c96f2c6d7523967aa688705dad283be5c2a2dd27b9155a24cbc4a2519",
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2026-07-13T21:57:17Z",
         "updated_at": "2026-07-13T21:57:17Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_SKR-Mini-E3-V3_UBL-ProUI-EX-IS-07-13.bin"
@@ -51008,7 +51008,7 @@
         "state": "uploaded",
         "size": 287328,
         "digest": "sha256:218ef64ff8009844f10fbd0e03b211cd84d82f7972930a5d857e9ad821a0a1df",
-        "download_count": 14,
+        "download_count": 16,
         "created_at": "2026-07-13T21:57:53Z",
         "updated_at": "2026-07-13T21:57:53Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_SKR-Mini-E3-V3_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -51044,7 +51044,7 @@
         "state": "uploaded",
         "size": 281208,
         "digest": "sha256:e7e5a4678f9e8024e7bd93fdc69404e116a08045f409d94e76433f658e4eb34e",
-        "download_count": 7,
+        "download_count": 10,
         "created_at": "2026-07-13T21:58:26Z",
         "updated_at": "2026-07-13T21:58:26Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/Ender_SKR-Mini-E3-V3_UBL-ProUI-EX-MPC-07-13.bin"
@@ -52088,7 +52088,7 @@
         "state": "uploaded",
         "size": 174068,
         "digest": "sha256:b3c79820cb60648bd60117c27d2241bae7ba1830c043681ac7bb44f9e3bdcaff",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-07-13T21:40:41Z",
         "updated_at": "2026-07-13T21:40:41Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_Default-07-13.bin"
@@ -53348,7 +53348,7 @@
         "state": "uploaded",
         "size": 215136,
         "digest": "sha256:07153c8331d4a66163577af9cab168280b9c506b353268464c51334a49d4ea79",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T22:39:18Z",
         "updated_at": "2026-07-13T22:39:18Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_SPRT13_BMP_BLT-ProUI-EX-MPC-07-13.bin"
@@ -53384,7 +53384,7 @@
         "state": "uploaded",
         "size": 219872,
         "digest": "sha256:eb3688dd74e4d8391963008f2cc4610ac913ad70882026f4dbb57ea473177228",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T22:29:58Z",
         "updated_at": "2026-07-13T22:29:58Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_SPRT13_BMP_UBL-ProUI-EX-07-13.bin"
@@ -53456,7 +53456,7 @@
         "state": "uploaded",
         "size": 231956,
         "digest": "sha256:4e29906ad100af48d8ca50ea9363487c338791826c382d4bb92b1e7cc27a7d7a",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T22:12:41Z",
         "updated_at": "2026-07-13T22:12:41Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_SPRT13_BMP_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -53492,7 +53492,7 @@
         "state": "uploaded",
         "size": 225648,
         "digest": "sha256:7b68e62c3d1f700396b7c4fe52ab618d0ae589ea21beebf43cfa0dd2459a20db",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T22:32:10Z",
         "updated_at": "2026-07-13T22:32:10Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_SPRT13_BMP_UBL-ProUI-EX-MPC-07-13.bin"
@@ -53672,7 +53672,7 @@
         "state": "uploaded",
         "size": 224096,
         "digest": "sha256:4e6814879428f7e2800e5f40afb994b76a34dafeb04d7bb355efe299b7418359",
-        "download_count": 16,
+        "download_count": 17,
         "created_at": "2026-07-13T22:32:08Z",
         "updated_at": "2026-07-13T22:32:08Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_UBL-ProUI-EX-07-13.bin"
@@ -53744,7 +53744,7 @@
         "state": "uploaded",
         "size": 236204,
         "digest": "sha256:e7ec31b250dc45adb7cf1a341b9e1fa370cdbec285a7b9472fae65028fd9d557",
-        "download_count": 53,
+        "download_count": 55,
         "created_at": "2026-07-13T22:22:32Z",
         "updated_at": "2026-07-13T22:22:32Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -53780,7 +53780,7 @@
         "state": "uploaded",
         "size": 229872,
         "digest": "sha256:c523daa3dd73dfb584af887b941ae7a8670fb18d30d313cf5e5c20c4bc8c6424",
-        "download_count": 17,
+        "download_count": 18,
         "created_at": "2026-07-13T22:31:09Z",
         "updated_at": "2026-07-13T22:31:09Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_422_UBL-ProUI-EX-MPC-07-13.bin"
@@ -54392,7 +54392,7 @@
         "state": "uploaded",
         "size": 199496,
         "digest": "sha256:76222b7a3c995cb5f04492a956fbcd616136e76b76dc462d7794e2f17a8436bd",
-        "download_count": 2,
+        "download_count": 3,
         "created_at": "2026-07-13T21:45:53Z",
         "updated_at": "2026-07-13T21:45:53Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_427_MM-ProUI-EX-07-13.bin"
@@ -55832,7 +55832,7 @@
         "state": "uploaded",
         "size": 224072,
         "digest": "sha256:328e1b76c327e9a548a2ef59fe2ea4e68b82d83f995bafdbc92033bde3922a05",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-07-13T22:08:19Z",
         "updated_at": "2026-07-13T22:08:20Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_427_UBL-ProUI-EX-07-13.bin"
@@ -57128,7 +57128,7 @@
         "state": "uploaded",
         "size": 207684,
         "digest": "sha256:866adf19b673ebb1b6f851bc18f5fbde57b57bf60c3c6c617b9b24513fd9aafe",
-        "download_count": 14,
+        "download_count": 15,
         "created_at": "2026-07-13T22:43:38Z",
         "updated_at": "2026-07-13T22:43:38Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_BLT-ProUI-EX-07-13.bin"
@@ -57164,7 +57164,7 @@
         "state": "uploaded",
         "size": 214148,
         "digest": "sha256:731d7ba280a8550e59d34128f41a3ed1894f3d6719bbc9c144aa260e39eae925",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-07-13T22:40:30Z",
         "updated_at": "2026-07-13T22:40:30Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_BLT-ProUI-EX-IS-07-13.bin"
@@ -58568,7 +58568,7 @@
         "state": "uploaded",
         "size": 207796,
         "digest": "sha256:9f8e3a278bf691f0ef2e970ddc8f147899ed5a3bde4133ea0290c3f1194921fe",
-        "download_count": 4,
+        "download_count": 6,
         "created_at": "2026-07-13T22:41:34Z",
         "updated_at": "2026-07-13T22:41:35Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_SPRT13_BLT-ProUI-EX-07-13.bin"
@@ -59000,7 +59000,7 @@
         "state": "uploaded",
         "size": 217464,
         "digest": "sha256:b2824aeb5aebfab8485c88fcad82ff2d901fd35abdde2a1427a98beea1825b36",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-07-13T22:27:40Z",
         "updated_at": "2026-07-13T22:27:40Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_SPRT13_UBL-ProUI-EX-07-13.bin"
@@ -59144,7 +59144,7 @@
         "state": "uploaded",
         "size": 217352,
         "digest": "sha256:432c71cce521c5d610c4a15eab21fbb9446629c45bb56c69217c94bbed344674",
-        "download_count": 29,
+        "download_count": 34,
         "created_at": "2026-07-13T22:27:22Z",
         "updated_at": "2026-07-13T22:27:22Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_UBL-ProUI-EX-07-13.bin"
@@ -59180,7 +59180,7 @@
         "state": "uploaded",
         "size": 223808,
         "digest": "sha256:462b10d1127106a14419334726e366bedfd2394647a3fd1b2402adc24fc0a1dc",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-07-13T22:27:12Z",
         "updated_at": "2026-07-13T22:27:12Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_UBL-ProUI-EX-IS-07-13.bin"
@@ -59216,7 +59216,7 @@
         "state": "uploaded",
         "size": 228896,
         "digest": "sha256:987eb8f9622a0a6955abb29fab5499e1ccfeaa47b7378405850fff1149be3e18",
-        "download_count": 13,
+        "download_count": 14,
         "created_at": "2026-07-13T22:18:29Z",
         "updated_at": "2026-07-13T22:18:29Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_UBL-ProUI-EX-IS-MPC-07-13.bin"
@@ -59252,7 +59252,7 @@
         "state": "uploaded",
         "size": 222376,
         "digest": "sha256:edb93daeacbd73c52d2eb6a6fbf655d5032da828a695c387102b808339d1e019",
-        "download_count": 13,
+        "download_count": 15,
         "created_at": "2026-07-13T22:28:04Z",
         "updated_at": "2026-07-13T22:28:05Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-7-ender3/TJC-Ender_GD32_422_UBL-ProUI-EX-MPC-07-13.bin"
@@ -69459,7 +69459,7 @@
         "state": "uploaded",
         "size": 211604,
         "digest": "sha256:045684b8a05c5e60df7996fd3c5eb4445d85f34df6caf253228731127983d3bb",
-        "download_count": 41,
+        "download_count": 42,
         "created_at": "2026-04-18T05:36:51Z",
         "updated_at": "2026-04-18T05:36:51Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-4/Aquila_GD32_MM-ProUI-EX-04-18.bin"
@@ -110196,7 +110196,7 @@
         "state": "uploaded",
         "size": 216984,
         "digest": "sha256:807301b6339b6c7a1e2d56bf0fb994a6992708a7a9ee20d4f50948d6a486e038",
-        "download_count": 22,
+        "download_count": 24,
         "created_at": "2026-04-18T04:47:36Z",
         "updated_at": "2026-04-18T04:47:36Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3h-4-ender3/Ender_GD32_422_UBL-ProUI-EX-04-18.bin"
@@ -132391,7 +132391,7 @@
         "state": "uploaded",
         "size": 207012,
         "digest": "sha256:b812a57a0b5d2b942a7216963ac44961b5f96003fcb37f4b66ae8be0f283926c",
-        "download_count": 23,
+        "download_count": 26,
         "created_at": "2025-12-26T21:01:10Z",
         "updated_at": "2025-12-26T21:01:10Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3g-12-ender3/Ender_GD32_422_BLT-ProUI-EX-12-26.bin"
@@ -132427,7 +132427,7 @@
         "state": "uploaded",
         "size": 213468,
         "digest": "sha256:51f4e648a905aef3f421481fb6efb87a004f508d4c2bae19c3871b11d68c324f",
-        "download_count": 22,
+        "download_count": 23,
         "created_at": "2025-12-26T21:02:33Z",
         "updated_at": "2025-12-26T21:02:33Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3g-12-ender3/Ender_GD32_422_BLT-ProUI-EX-IS-12-26.bin"
@@ -134407,7 +134407,7 @@
         "state": "uploaded",
         "size": 217848,
         "digest": "sha256:52ca99784423505827d60910e73744e7e9a029aef9f52ebc360268e31981c751",
-        "download_count": 22,
+        "download_count": 23,
         "created_at": "2025-12-26T20:58:36Z",
         "updated_at": "2025-12-26T20:58:36Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3g-12-ender3/Ender_GD32_422_UBL-ProUI-EX-12-26.bin"
@@ -159770,7 +159770,7 @@
         "state": "uploaded",
         "size": 226508,
         "digest": "sha256:ad24e451eebc9884c67548648a1d07886f689c1950eb88059c548ed7cf279aa1",
-        "download_count": 52,
+        "download_count": 53,
         "created_at": "2025-12-26T07:28:12Z",
         "updated_at": "2025-12-26T07:28:12Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3g-12/Aquila_N32_IND_SPDY5_UBL-ProUI-EX-12-26.bin"
@@ -201155,7 +201155,7 @@
         "state": "uploaded",
         "size": 230420,
         "digest": "sha256:ffa56e17b2fc69daf7b4047f5924f59c9f49f17e84c72d66eae9716105664c76",
-        "download_count": 14,
+        "download_count": 15,
         "created_at": "2025-11-23T08:39:24Z",
         "updated_at": "2025-11-23T08:39:24Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3g-11-1/Aquila_N32_UBL-ProUI-EX-11-23.bin"
@@ -280450,7 +280450,7 @@
         "state": "uploaded",
         "size": 213628,
         "digest": "sha256:681a9b281f2e3be8188ee3b9ce10b676690fe7deccf0c9cbb828227e91d39253",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2025-11-16T12:08:16Z",
         "updated_at": "2025-11-16T12:08:16Z",
         "browser_download_url": "https://github.com/classicrocker883/MRiscoCProUI/releases/download/2.1.3g-11/Aquila_N32_MM-ProUI-EX-11-16.bin"
